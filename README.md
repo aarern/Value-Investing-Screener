@@ -24,4 +24,4 @@ This is a firm's economic profit, money earned by having a competitive advantage
 With intrinsic enterprise value calculated, we subtract the firm’s debt and add its cash and equivalents to calculate the intrinsic equity value. We divide the current market equity value by the intrinsic equity value to calculate the price-to-value ratio. A firm with a price-to-value ratio less than one may be intrinsically worth more than the market prices it, making it a candidate for value investing.
 
 ## Excel Plug-in
-To use the model, install the Capital IQ Excel plug-in using this link. <(https://pages.marketintelligence.spglobal.com/PiperSandler-ScreeningandExcelPluginCIQ.html)>
+To use the model, install the Capital IQ Excel plug-in using this link. (https://pages.marketintelligence.spglobal.com/PiperSandler-ScreeningandExcelPluginCIQ.html)

@@ -1,5 +1,5 @@
 # Value-Investing-Screener
-A top-down funnel that filters U.S.-based companies based on value-investing fundamentals. 
+This top-down model filters U.S.-headquartered companies based on value-investing fundamentals. 
 
 ## Purpose
 This tool is for idea generation, not portfolio construction. Use it if you're looking for a new company to research and want to start by filtering on corporate fundamentals. It calculates the price-to-value ratio using value investing principles.

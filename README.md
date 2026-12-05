@@ -4,6 +4,10 @@ A top-down funnel that filters U.S. based companies based on value investing fun
 ## Purpose
 This tool is for idea generation, not portfolio construction. Use it if you’re looking for a new company to research and want to start by filtering on corporate fundamentals. It calculates the price-to-value ratio using value investing principles.
 
+<img width="823" height="363" alt="image" src="https://github.com/user-attachments/assets/00fac7d2-86d0-4ea5-bf2a-c0a54686715a" />
+<img width="1138" height="319" alt="image" src="https://github.com/user-attachments/assets/a21c53cc-c7f6-4534-9f43-783001e4219a" />
+<img width="2048" height="291" alt="Value screener" src="https://github.com/user-attachments/assets/5509413a-292b-48bc-805c-5c7ee9d7c48f" />
+
 ## Methodology 
 This model starts with all common shares and BDCs listed on the NYSE and NASDAQ and pulls fundamental financial information from Capital IQ. Examples of fundamentals are unlevered free cash flow yield (UFCF), return on invested capital (ROIC), and operating margin (EBIT margin). It also pulls other metrics like the cash conversion cycle (CCC), Altman Z-score, and equity research analyst ratings (buy, sell). This tool is customizable and lets users filter common shares using many fundamental indicators.
 

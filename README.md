@@ -4,7 +4,7 @@ A top-down funnel that filters U.S. based companies based on value investing fun
 ## Purpose
 This tool is for idea generation, not portfolio construction. Use it if you’re looking for a new company to research and want to start by filtering on corporate fundamentals. It calculates the price-to-value ratio using value investing principles.
 
-<img width="823" height="363" alt="image" src="https://github.com/user-attachments/assets/00fac7d2-86d0-4ea5-bf2a-c0a54686715a" />
+<img width="778" height="232" alt="image" src="https://github.com/user-attachments/assets/33d13b08-e438-41c9-bd47-f6a01ba46d87" />
 <img width="1138" height="319" alt="image" src="https://github.com/user-attachments/assets/a21c53cc-c7f6-4534-9f43-783001e4219a" />
 <img width="2048" height="291" alt="Value screener" src="https://github.com/user-attachments/assets/5509413a-292b-48bc-805c-5c7ee9d7c48f" />
 

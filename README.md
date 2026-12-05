@@ -6,7 +6,7 @@ This tool is for idea generation, not portfolio construction. Use it if you’re
 
 <img width="859" height="364" alt="image" src="https://github.com/user-attachments/assets/a96ec74a-9ea2-40e9-8845-610878687de8" />
 <img width="1132" height="294" alt="image" src="https://github.com/user-attachments/assets/5e58e0b1-9d43-48ee-b19d-0d8516b4044b" />
-<img width="2172" height="724" alt="Value output" src="https://github.com/user-attachments/assets/13deb43e-05b2-45f5-99e7-b13278ddcd2e" />
+<img width="2048" height="191" alt="Value output" src="https://github.com/user-attachments/assets/9ba9fbde-cd91-4164-bf3e-659b1da9a5d6" />
 
 ## Methodology 
 This model starts with all common shares and BDCs listed on the NYSE and NASDAQ and pulls fundamental financial information from Capital IQ. Examples of fundamentals are unlevered free cash flow yield (UFCF), return on invested capital (ROIC), and operating margin (EBIT margin). It also pulls other metrics like the cash conversion cycle (CCC), Altman Z-score, and equity research analyst ratings (buy, sell). This tool is customizable and lets users filter common shares using many fundamental indicators.

@@ -4,9 +4,6 @@ A top-down funnel that filters U.S. based companies based on value investing fun
 ## Purpose
 This tool is for idea generation, not portfolio construction. Use it if you’re looking for a new company to research and want to start by filtering on corporate fundamentals. It calculates the price-to-value ratio using value investing principles.
 
-## Excel Plug-in
-To use the model, install the Capital IQ Excel plug-in using this link.
-
 ## Methodology 
 This model starts with all common shares and BDCs listed on the NYSE and NASDAQ and pulls fundamental financial information from Capital IQ. Examples of fundamentals are unlevered free cash flow yield (UFCF), return on invested capital (ROIC), and operating margin (EBIT margin). It also pulls other metrics like the cash conversion cycle (CCC), Altman Z-score, and equity research analyst ratings (buy, sell). This tool is customizable and lets users filter common shares using many fundamental indicators.
 
@@ -25,3 +22,6 @@ This is a firm's economic profit, money earned by having a competitive advantage
 
 ### Price-to-value 
 With intrinsic enterprise value calculated, we subtract the firm’s debt and add its cash and equivalents to calculate the intrinsic equity value. We divide the current market equity value by the intrinsic equity value to calculate the price-to-value ratio. A firm with a price-to-value ratio less than one may be intrinsically worth more than the market prices it, making it a candidate for value investing.
+
+## Excel Plug-in
+To use the model, install the Capital IQ Excel plug-in using this link. <(https://pages.marketintelligence.spglobal.com/PiperSandler-ScreeningandExcelPluginCIQ.html)>

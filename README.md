@@ -14,6 +14,7 @@ This model starts with all common shares and BDCs listed on the NYSE and NASDAQ 
 ## Weighted Average Cost of Capital (WACC)
 It then calculates the WACC for all companies. This model assumes a blended flat tax rate of 25.5%, which includes the 21.0% corporate income tax rate and a 4.5% average net tax rate across all states. It also uses the interest rate on debt for the cost of debt, rather than the yield to maturity (YTM). This is because pulling the YTM on long-term debt for all corporations wasn’t feasible with a Capital IQ formula.
 ![WACC formula](https://media.wallstreetprep.com/uploads/2023/09/18170155/Cost-of-Capital-Formula-960x411.jpg)
+
 We calculated the cost of equity (CAPM) using the 3-month Treasury bill return as the risk-free rate, the company's 5-year beta (regressed to the returns of the S&P 500), and the market return, defined as the average return of the S&P 500 compounded back to 1/4/1988. 
 
 We calculated the debt and equity weights by sorting all companies by industry and calculating the median debt and equity weight by industry. We defined the median weightages as the target capital structure. We unlevered and relevered betas to the target capital structure.
@@ -22,6 +23,7 @@ We calculated the debt and equity weights by sorting all companies by industry a
 The model first calculates intrinsic enterprise value by finding the firm’s economic profit. Economic profit is a company's ability to earn a return on every dollar it invests (ROIC) that exceeds its hurdle rate (WACC). The spread between these two is multiplied by invested capital (IC), which is the dollars a firm invests in its net PP&E and net operating working capital accounts.
 ![Economic Profit](https://media.wallstreetprep.com/uploads/2023/10/10172747/Economic-Profit-Formula-960x304.jpg)
 ![Invested Capital](https://media.wallstreetprep.com/uploads/2023/08/26222347/Invested-Capital-Formula-IC-960x411.jpg)
+
 This is a firm's economic profit, money earned by having a competitive advantage. Intuitively, if a firm earns above its hurdle rate, it has some sort of competitive advantage. However, competitive advantages rarely last, given the fast-follower principle. Other companies will move and adopt this company's strategy to also earn an above-average return, which means industry returns will converge with their cost of capital. Given this, we assume a firm earning economic profit will continue to do so for up to five years. This profit is discounted back using WACC, and is summed up and added to the firm's invested capital to calculate intrinsic enterprise value.
 
 ## Price-to-value 
